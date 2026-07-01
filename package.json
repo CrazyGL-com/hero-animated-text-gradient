@@ -1,7 +1,7 @@
 {
 	"name": "@crazygl/hero-animated-text-gradient",
-	"version": "0.1.0",
-	"description": "Animated Text Gradient — heading filled with a slowly-shifting multi-stop gradient that loops across up to five user colours.",
+	"version": "0.1.1",
+	"description": "Animated Text Gradient — A heading filled with a slowly-shifting multi-stop gradient that loops across up to five user colours, with controllable angle and speed. A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
 	"type": "module",
 	"main": "./dist/index.js",
 	"module": "./dist/index.js",
@@ -21,7 +21,7 @@
 		"LICENSE"
 	],
 	"dependencies": {
-		"@crazygl/core": "^0.1.0"
+		"@crazygl/core": "^0.1.1"
 	},
 	"peerDependencies": {
 		"react": ">=18",
@@ -36,5 +36,28 @@
 	},
 	"publishConfig": {
 		"access": "public"
+	},
+	"keywords": [
+		"gradient",
+		"animated",
+		"typography",
+		"background-clip",
+		"animated-text-gradient",
+		"crazygl",
+		"hero",
+		"hero-section",
+		"webgl",
+		"react",
+		"animation",
+		"ui",
+		"landing-page",
+		"interactive",
+		"frontend",
+		"component",
+		"canvas",
+		"three"
+	],
+	"bugs": {
+		"url": "https://github.com/crazygl-com/hero-animated-text-gradient/issues"
 	}
 }

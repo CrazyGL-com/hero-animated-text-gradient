@@ -3,7 +3,7 @@ name: animated-text-gradient
 description: "A heading filled with a slowly-shifting multi-stop gradient that loops across up to five user colours, with controllable angle and speed."
 metadata:
   author: "@ybouane"
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 ## How To Use This Skill
